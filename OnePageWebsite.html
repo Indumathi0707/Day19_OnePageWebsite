@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My One Page Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            background: lavender;
+            color: black;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: lavender;
+            color: black;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My One Page Website</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Welcome</h2>
+        <p>This is a responsive one-page website built with HTML5 and CSS3. It includes a header, footer, navigation bar, image gallery, and section navigation with smooth scrolling.</p>
+    </section>
+
+    <section id="gallery">
+        <h2>Image Gallery</h2>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc" alt="College Campus">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b" alt="Library Study">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f" alt="Graduation Ceremony">
+            <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b" alt="Group Study">
+            <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765" alt="College Hallway">
+            <img src="https://images.unsplash.com/photo-1522661067900-ab829854a57f" alt="Classroom Discussion">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Group Project">
+            <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0" alt="Study Desk">
+            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350" alt="Science Lab">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655" alt="Open Study Area">
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About</h2>
+        <p>This site demonstrates the use of HTML5 semantic elements, CSS3 Flexbox, and Grid layout. It is fully responsive, features smooth navigation to sections, and adapts to different screen sizes without JavaScript.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 My One Page Website. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
